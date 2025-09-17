@@ -1,0 +1,75 @@
+/* General styles for the download preview and PDF */
+#resume-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.resume-pdf-container {
+    padding: 2rem;
+    font-size: 11pt;
+}
+
+/* Base styles for resume sections */
+.resume-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.resume-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+.contact-info {
+    font-size: 0.9rem;
+    color: #666;
+}
+.profile-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+}
+.job-entry, .edu-entry {
+    margin-bottom: 15px;
+}
+h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+p.dates {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Download button container */
+.download-section {
+    text-align: center;
+    margin: 20px auto;
+}
+
+#downloadPdfBtn {
+    background-color: #3f51b5;
+    color: #fff;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#downloadPdfBtn:hover {
+    background-color: #303f9f;
+}

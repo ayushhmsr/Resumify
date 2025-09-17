@@ -1,0 +1,70 @@
+.resume-pdf-container.template-5 {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    display: grid;
+    grid-template-columns: 35% 65%;
+}
+
+.sidebar-5 {
+    background-color: #f7ede3; /* Light beige from the image */
+    padding: 20px;
+}
+.sidebar-5 h3 {
+    text-transform: uppercase;
+    font-size: 1.2em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #5c4b3a;
+}
+.sidebar-5 .contact-info, .sidebar-5 .skills-list, .sidebar-5 .certifications {
+    margin-bottom: 20px;
+}
+.sidebar-5 .contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+.sidebar-5 .contact-info i {
+    color: #5c4b3a;
+}
+.sidebar-5 .skills-list li, .sidebar-5 .certifications li {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+.main-content-5 {
+    background-color: #fff;
+    padding: 20px 40px;
+}
+.main-content-5 .name-header {
+    background-color: #e6e3df; /* Matching header color */
+    padding: 10px;
+    text-align: right;
+    margin: -20px -40px 20px -40px; /* Extend header to edges */
+}
+.main-content-5 .name-header h1 {
+    font-size: 2.5em;
+    color: #5c4b3a;
+}
+.main-content-5 .section-title {
+    text-transform: uppercase;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+.job-entry-5, .education-entry-5 {
+    margin-bottom: 15px;
+}
+.job-entry-5 h4 {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.job-entry-5 p, .education-entry-5 p {
+    font-size: 0.95em;
+}

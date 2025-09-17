@@ -1,0 +1,46 @@
+.classic-theme {
+    font-family: serif;
+    color: #000;
+    line-height: 1.5;
+}
+.classic-theme .resume-header {
+    border-bottom: 2px solid #000;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    text-align: left;
+}
+.classic-theme .resume-header h1 {
+    font-size: 2em;
+    font-weight: bold;
+}
+.classic-theme .contact-info {
+    font-size: 0.9em;
+    color: #444;
+}
+.classic-theme .divider {
+    border-bottom: 2px solid #000;
+    margin-bottom: 20px;
+}
+.classic-theme h3 {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+.classic-theme .job-entry, .classic-theme .edu-entry {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.classic-theme .job-entry p, .classic-theme .edu-entry p {
+    font-size: 1em;
+}
+.classic-theme .details-left {
+    flex: 1;
+}
+.classic-theme .details-right {
+    text-align: right;
+}
+.classic-theme .dates {
+    font-style: italic;
+}

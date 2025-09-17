@@ -1,0 +1,267 @@
+/* Basic Reset and Box Sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* Light Mode Styles (Default) */
+.main-wrapper.light-mode {
+    background: radial-gradient(circle, rgba(240, 242, 245, 1) 0%, rgba(220, 222, 225, 1) 100%);
+    color: #333;
+}
+.main-wrapper.light-mode .form-container {
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.main-wrapper.light-mode .page-title { color: #1a237e; }
+.main-wrapper.light-mode .subheading { color: #555; }
+.main-wrapper.light-mode .card-like {
+    background-color: #fcfcfc;
+    border: 1px solid #c5c5c5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.main-wrapper.light-mode .card-like:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+.main-wrapper.light-mode .form-section h3 { color: #222; }
+.main-wrapper.light-mode .form-section h3 svg { color: #3f51b5; }
+.main-wrapper.light-mode .form-group label { color: #4a5568; }
+.main-wrapper.light-mode input::placeholder,
+.main-wrapper.light-mode textarea::placeholder { color: #7a7a7a; }
+.main-wrapper.light-mode input[type="text"],
+.main-wrapper.light-mode input[type="email"],
+.main-wrapper.light-mode input[type="tel"],
+.main-wrapper.light-mode input[type="url"],
+.main-wrapper.light-mode input[type="date"],
+.main-wrapper.light-mode textarea {
+    background-color: #f5f5f5;
+    border: 1px solid #c5c5c5;
+    color: #333;
+}
+.main-wrapper.light-mode .remove-button { color: #ef4444; }
+.main-wrapper.light-mode .add-button { background-color: #43a047; }
+.main-wrapper.light-mode .submit-button { background-color: #3f51b5; color: #fff; }
+.main-wrapper.light-mode #formProgressBar { background-color: #3f51b5; }
+.main-wrapper.light-mode #modeToggle { background-color: #e5e7eb; }
+.main-wrapper.light-mode #modeToggle svg { color: #4b5563; }
+.main-wrapper.light-mode .resume-assistant {
+    background-color: #fcfcfc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+.main-wrapper.light-mode .resume-assistant h3 { color: #1a237e; border-color: #e2e8f0; }
+.main-wrapper.light-mode .resume-assistant span { color: #333; }
+.main-wrapper.light-mode .ats-score { color: #3f51b5; }
+.main-wrapper.light-mode #atsScoreBar { background-color: #3f51b5; }
+.main-wrapper.light-mode .ats-checklist p { color: #7f8c8d; }
+.main-wrapper.light-mode .ats-checklist .text-green-600 { color: #16a34a; }
+.main-wrapper.light-mode #skillList { background-color: #f0f4f8; }
+.main-wrapper.light-mode #skillList p { color: #4a5568; }
+.main-wrapper.light-mode #copySkillsBtn { background-color: #4b5563; }
+.main-wrapper.light-mode #writingSuggestions { background-color: #fffbe6; color: #78350f; }
+
+
+/* Dark Mode Styles */
+.main-wrapper.dark-mode {
+    background: #0d1117;
+    color: #e5e7eb;
+}
+.main-wrapper.dark-mode .form-container {
+    background-color: #161b22;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+.main-wrapper.dark-mode .page-title { color: #58a6ff; }
+.main-wrapper.dark-mode .subheading { color: #a0aec0; }
+.main-wrapper.dark-mode .card-like {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.main-wrapper.dark-mode .card-like:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+.main-wrapper.dark-mode .form-section h3 { color: #e5e7eb; }
+.main-wrapper.dark-mode .form-section h3 svg { color: #58a6ff; }
+.main-wrapper.dark-mode .form-group label { color: #a0aec0; }
+.main-wrapper.dark-mode input::placeholder,
+.main-wrapper.dark-mode textarea::placeholder { color: #6b7280; }
+.main-wrapper.dark-mode input[type="text"],
+.main-wrapper.dark-mode input[type="email"],
+.main-wrapper.dark-mode input[type="tel"],
+.main-wrapper.dark-mode input[type="url"],
+.main-wrapper.dark-mode input[type="date"],
+.main-wrapper.dark-mode textarea {
+    background-color: #2d3748;
+    border: 1px solid #4a5568;
+    color: #e5e7eb;
+}
+.main-wrapper.dark-mode .link-item,
+.main-wrapper.dark-mode .work-experience-item,
+.main-wrapper.dark-mode .education-item {
+    background-color: #2d3748;
+    border-color: #4a5568;
+}
+.main-wrapper.dark-mode .remove-button { color: #f87171; }
+.main-wrapper.dark-mode .add-button { background-color: #27ae60; }
+.main-wrapper.dark-mode .submit-button { background-color: #58a6ff; color: #0d1117; }
+.main-wrapper.dark-mode #formProgressBar { background-color: #58a6ff; }
+.main-wrapper.dark-mode #modeToggle { background-color: #1a202c; }
+.main-wrapper.dark-mode #modeToggle svg { color: #58a6ff; }
+.main-wrapper.dark-mode .resume-assistant {
+    background-color: rgba(22, 27, 34, 0.95);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+.main-wrapper.dark-mode .resume-assistant h3 { color: #58a6ff; border-color: #30363d; }
+.main-wrapper.dark-mode .resume-assistant span { color: #e5e7eb; }
+.main-wrapper.dark-mode .ats-score { color: #58a6ff; }
+.main-wrapper.dark-mode #atsScoreBar { background-color: #58a6ff; }
+.main-wrapper.dark-mode .ats-checklist p { color: #a0aec0; }
+.main-wrapper.dark-mode .ats-checklist .text-green-600 { color: #48bb78; }
+.main-wrapper.dark-mode #skillList { background-color: #2d3748; }
+.main-wrapper.dark-mode #skillList p { color: #a0aec0; }
+.main-wrapper.dark-mode #copySkillsBtn { background-color: #4b5563; }
+.main-wrapper.dark-mode #writingSuggestions { background-color: #2d3748; color: #f6ad55; }
+
+
+/* Common styles */
+.form-container, .resume-assistant {
+    border-radius: 16px;
+    padding: 2.5rem;
+    transition: all 0.5s ease;
+}
+.card-like {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.form-section h3 svg { transition: color 0.3s; }
+.form-section h3 { transition: color 0.3s; }
+.form-section .remove-button { transition: color 0.3s; }
+.form-group label { transition: color 0.3s; }
+input[type="text"], input[type="email"], input[type="tel"], input[type="url"], input[type="date"], textarea {
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+/* Auto-expanding textareas */
+textarea {
+  resize: none;
+  overflow: hidden;
+}
+.add-button, .submit-button {
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Desktop-only styles */
+@media (min-width: 1024px) {
+    .main-layout {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 2rem;
+    }
+    .resume-assistant {
+        position: sticky;
+        top: 2rem;
+        align-self: start;
+        display: block !important;
+    }
+    .assistant-toggle-btn {
+        display: none;
+    }
+    .assistant-content {
+        display: block !important;
+    }
+}
+
+/* Mobile-only styles */
+@media (max-width: 1023px) {
+    .main-layout {
+        display: block;
+    }
+    .resume-assistant {
+        position: relative;
+        width: 100%;
+        margin-top: 2rem;
+        border-radius: 10px;
+    }
+    .assistant-content {
+        display: block !important;
+    }
+    .assistant-toggle-btn {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-container { padding: 1.5rem; }
+    .page-title { font-size: 2rem; }
+    .subheading { font-size: 0.9rem; }
+    .card-like { padding: 20px; margin-bottom: 20px; }
+    .section-title { font-size: 1.2rem; margin-bottom: 15px; }
+    .form-group { margin-bottom: 15px; }
+    input[type="text"], input[type="email"], input[type="tel"], input[type="url"], input[type="date"], textarea {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    .form-group label { font-size: 0.8rem; }
+    .add-button, .submit-button { padding: 10px 15px; font-size: 0.9rem; }
+}
+
+/* Career Path Modal sizing and responsiveness */
+#careerModal { 
+    padding: 1rem; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1000;
+    overflow-y: auto;
+}
+#careerModal > div { 
+    width: 100%; 
+    max-height: 100vh;
+    overflow-y: auto;
+}
+#careerChartContainer { 
+    overflow: auto; 
+    max-height: 60vh;
+}
+#careerChartContainer svg { width: 100% !important; height: auto !important; }
+#careerChartContainer .mermaid { max-width: 100%; }
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+    overflow: hidden;
+}
+
+/* Landscape orientation on laptop/desktop */
+@media (min-width: 1024px) {
+    #careerModal > div { max-width: 80rem; /* ~1280px - wider for landscape */ }
+    #careerChartContainer { max-height: 50vh; /* shorter height for landscape */ }
+}
+
+/* Portrait orientation on mobile */
+@media (max-width: 767px) {
+    #careerModal > div { margin: 1rem; padding: 1rem; border-radius: 12px; }
+    #careerChartContainer { max-height: 80vh; /* taller height for portrait */ }
+}
